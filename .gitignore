@@ -1,0 +1,7 @@
+*.jks
+*.keystore
+*.idsig
+*.log
+*.bak
+xposed/build/
+xposed/classes.dex

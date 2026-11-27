@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string-array name="xposedscope">
+    <item>com.nearme.instant.platform</item>
+    <item>com.nearme.instant.card</item>
+    <item>com.oplus.pantanal.ums</item>
+    <item>com.oplus.wallpapers</item>
+    <item>com.android.systemui</item>
+  </string-array>
+</resources>

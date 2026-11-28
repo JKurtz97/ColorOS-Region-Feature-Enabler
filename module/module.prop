@@ -1,6 +1,6 @@
 id=coloros_region_feature_enabler
 name=ColorOS Region Feature Enabler
-version=v1.2
-versionCode=102
+version=v1.3
+versionCode=13
 author=JKurtz
 description=Enable region exclusive feature from China/India, currently iPhone calls and notifications sync, and lock screen widgets.
